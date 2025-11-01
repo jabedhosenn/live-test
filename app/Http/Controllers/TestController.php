@@ -22,7 +22,7 @@ class TestController extends Controller
         return response()->json([
             'status' => 'success',
             'message' => 'Session data has been set successfully.',
-            'code' => 200,
+            'code' => 201,
         ]);
     }
 
@@ -31,3 +31,4 @@ class TestController extends Controller
         $email = session('email', 'Not Provided');
         return view('dashboard', compact('name', 'email'));
     }
+}
